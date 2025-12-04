@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Gallery</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark"></span>
+        <strong>My Portfolio</strong>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#process-ui">UI/UX Process</a>
+        <a href="#process-web">Web Process</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>UI/UX & Web Projects with GitHub Links</h1>
+      <p>Explore our projects. Filter by category, view live previews, and check the GitHub repositories.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#gallery">View Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTERS -->
+  <div class="filters" role="group" aria-label="Project filters">
+    <button class="chip active" data-filter="all" aria-pressed="true">All</button>
+    <button class="chip" data-filter="uiux" aria-pressed="false">UI/UX</button>
+    <button class="chip" data-filter="web" aria-pressed="false">Web</button>
+    <button class="chip" data-filter="motion" aria-pressed="false">Motion</button>
+    <button class="chip" data-filter="brand" aria-pressed="false">Brand</button>
+  </div>
+
+  <!-- PROJECT GALLERY -->
+  <section class="project-grid" id="gallery">
+    <!-- 10 Project Cards -->
+    <article class="project-card fade-up" data-cat="uiux" data-github="https://github.com/yourusername/ui-project1" data-load="1">
+      <img src="images/SEO Specialist - Personal Portfolio WordPress Theme.jpg" alt="UI Project 1">
+      <div class="project-content">
+        <h3 class="project-title">UI Dashboard</h3>
+        <p class="project-desc">Conversion-focused dashboard with clean hierarchy.</p>
+        <a class="github-link" href="https://github.com/kiongos254/ui-project1" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card fade-up" data-cat="web" data-github="https://github.com/yourusername/web-project1" data-load="1">
+      <img src="images/Casual Women's Clothing - Stylish Everyday Wear Landing Page.jpg" alt="Web Project 1">
+      <div class="project-content">
+        <h3 class="project-title">E-commerce Store</h3>
+        <p class="project-desc">Responsive storefront with animated product cards.</p>
+        <a class="github-link" href="https://github.com/yourusername/web-project1" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card fade-up" data-cat="motion" data-github="https://github.com/yourusername/motion-project1" data-load="1">
+      <img src="assets/motion-project1.gif" alt="Motion Project 1">
+      <div class="project-content">
+        <h3 class="project-title">Lottie Micro-interactions</h3>
+        <p class="project-desc">Smooth animated feedback for forms and UI states.</p>
+        <a class="github-link" href="https://github.com/yourusername/motion-project1" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card fade-up" data-cat="brand" data-github="https://github.com/yourusername/brand-project1" data-load="1">
+      <img src="images/About Us Inspirational Page Design.jpg" alt="Brand Project 1">
+      <div class="project-content">
+        <h3 class="project-title">Brand System</h3>
+        <p class="project-desc">Typography, colors, and component library for consistent branding.</p>
+        <a class="github-link" href="https://github.com/yourusername/brand-project1" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card fade-up" data-cat="uiux" data-github="https://github.com/yourusername/ui-project2" data-load="2">
+      <img src="assets/ui-project2.png" alt="UI Project 2">
+      <div class="project-content">
+        <h3 class="project-title">Mobile App UI</h3>
+        <p class="project-desc">Intuitive mobile interface optimized for touch interactions.</p>
+        <a class="github-link" href="https://github.com/yourusername/ui-project2" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card fade-up" data-cat="web" data-github="https://github.com/yourusername/web-project2" data-load="2">
+      <img src="assets/web-project2.png" alt="Web Project 2">
+      <div class="project-content">
+        <h3 class="project-title">Portfolio Website</h3>
+        <p class="project-desc">Custom personal portfolio with smooth animations.</p>
+        <a class="github-link" href="https://github.com/yourusername/web-project2" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card fade-up" data-cat="motion" data-github="https://github.com/yourusername/motion-project2" data-load="2">
+      <img src="assets/motion-project2.gif" alt="Motion Project 2">
+      <div class="project-content">
+        <h3 class="project-title">Hover Animations</h3>
+        <p class="project-desc">Interactive hover effects with fluid transitions.</p>
+        <a class="github-link" href="https://github.com/yourusername/motion-project2" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card fade-up" data-cat="brand" data-github="https://github.com/yourusername/brand-project2" data-load="2">
+      <img src="assets/brand-project2.png" alt="Brand Project 2">
+      <div class="project-content">
+        <h3 class="project-title">Logo Redesign</h3>
+        <p class="project-desc">Modern logo design with neon-inspired color palette.</p>
+        <a class="github-link" href="https://github.com/yourusername/brand-project2" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card fade-up" data-cat="uiux" data-github="https://github.com/yourusername/ui-project3" data-load="2">
+      <img src="assets/ui-project3.png" alt="UI Project 3">
+      <div class="project-content">
+        <h3 class="project-title">Analytics Dashboard</h3>
+        <p class="project-desc">Data visualization with clear hierarchy and animations.</p>
+        <a class="github-link" href="https://github.com/yourusername/ui-project3" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card fade-up" data-cat="web" data-github="https://github.com/yourusername/web-project3" data-load="2">
+      <img src="assets/web-project3.png" alt="Web Project 3">
+      <div class="project-content">
+        <h3 class="project-title">Blog CMS</h3>
+        <p class="project-desc">Custom CMS system with SEO-friendly architecture.</p>
+        <a class="github-link" href="https://github.com/yourusername/web-project3" target="_blank">
+          <img src="assets/github-icon.svg" alt="GitHub Link">
+        </a>
+      </div>
+    </article>
+  </section>
+
+  <!-- LOAD MORE -->
+  <div class="load-row">
+    <button class="btn load" id="loadMore">Load More Projects</button>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-media" id="modalMedia"></div>
+      <div class="modal-body">
+        <h3 id="modalTitle">Project Title</h3>
+        <p id="modalDesc" class="muted">Short project description.</p>
+        <div class="modal-actions">
+          <a class="btn primary" id="visitLink" href="#" target="_blank" rel="noopener">View on GitHub</a>
+          <button class="btn ghost" id="closeModal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    // IntersectionObserver for fade-up animation
+    const projects = [...document.querySelectorAll('.project-card')];
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    projects.forEach(p => observer.observe(p));
+
+    // Filters
+    const chips = [...document.querySelectorAll('.chip')];
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chips.forEach(c => { c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+        chip.classList.add('active'); chip.setAttribute('aria-pressed','true');
+
+        const filter = chip.dataset.filter;
+        projects.forEach(p => {
+          const match = filter === 'all' || p.dataset.cat === filter;
+          p.style.display = match ? 'block' : 'none';
+        });
+      });
+    });
+
+    // Load More
+    let currentBatch = 1;
+    const loadBtn = document.getElementById('loadMore');
+    const revealBatch = () => {
+      projects.forEach(p => {
+        const batch = Number(p.dataset.load || 1);
+        if(batch <= currentBatch){ p.style.display = 'block'; }
+      });
+      currentBatch++;
+      if(!projects.some(p => Number(p.dataset.load || 1) >= currentBatch)){
+        loadBtn.style.display = 'none';
+      }
+    };
+    // Hide batch >1 initially
+    projects.forEach(p => { if(Number(p.dataset.load || 1) > 1) p.style.display = 'none'; });
+    loadBtn.addEventListener('click', revealBatch);
+
+    // Modal
+    const modal = document.getElementById('modal');
+    const modalMedia = document.getElementById('modalMedia');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const visitLink = document.getElementById('visitLink');
+    const closeModal = document.getElementById('closeModal');
+
+    function openModal(card){
+      const media = card.querySelector('img').cloneNode(true);
+      modalMedia.innerHTML = '';
+      modalMedia.appendChild(media);
+
+      modalTitle.textContent = card.querySelector('.project-title').textContent;
+      modalDesc.textContent = card.querySelector('.project-desc').textContent;
+      visitLink.href = card.dataset.github;
+
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden','false');
+    }
+
+    projects.forEach(card => {
+      card.addEventListener('click', e => {
+        if(e.target.tagName.toLowerCase() === 'a') return;
+        openModal(card);
+      });
+    });
+
+    closeModal.addEventListener('click', () => {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden','true');
+      modalMedia.innerHTML = '';
+    });
+    modal.addEventListener('click', e => { if(e.target===modal){ closeModal.click(); } });
+    window.addEventListener('keydown', e => { if(e.key==='Escape' && modal.classList.contains('open')) closeModal.click(); });
+  </script>
+
+</body>
+</html>
