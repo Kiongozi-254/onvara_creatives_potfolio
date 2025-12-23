@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Onvara Creatives crafts premium logo designs, branding, UI/UX, and creative coding solutions. View our portfolio.">
+<title>Onvara Creatives</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="/Frontend/static/styles/index.css"/>
+<script src="/Frontend/static/script/index.js" defer></script>
+
+<script src="/Frontend/static/script/cms-integration.js" defer></script>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="nav-inner container">
+    <a class="logo" href="#home">
+      <img src="/images/logo.png" alt="Onvara Logo" class="logo-img">
+      <span>Onvara Creatives</span>
+    </a>
+    <button class="nav-toggle"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about1.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a href="contact.html" class="contact-link">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<main>
+  <section class="hero-section">
+    <div class="hero-inner container">
+      <h1 id="hero-title" class="hero-title">Onvara Creatives</h1>
+      <p id="hero-subtitle" class="hero-lead">At Onvara Creatives we turn ideas into striking visuals and meaningful experiences.</p>
+      <a href="Hire.html" class="cta">Hire us <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+  
+<section id="about" class="about-section" style="padding: 80px 0; background: #f9f9f9;">
+  <div class="container">
+    <h2 id="about-title">About Onvara Creatives</h2> <!-- ADD ID -->
+    <p id="about-content" class="about-text">
+      We are a creative agency specializing in branding, web design, and graphic solutions.
+    </p> <!-- ADD ID -->
+    
+    <!-- Stats section (optional) -->
+    <div class="stats" style="display: flex; justify-content: space-around; margin-top: 40px;">
+      <div class="stat">
+        <h3 id="stat-projects" style="font-size: 2.5rem; color: #007bff;">150+</h3>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat">
+        <h3 id="stat-clients" style="font-size: 2.5rem; color: #007bff;">89+</h3>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat">
+        <h3 id="stat-experience" style="font-size: 2.5rem; color: #007bff;">5+</h3>
+        <p>Years Experience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Add Testimonials section (if you don't have one): -->
+<section id="testimonials" class="testimonials-section" style="padding: 80px 0;">
+  <div class="container">
+    <h2 style="text-align: center; margin-bottom: 40px;">Client Testimonials</h2>
+    <div id="testimonials-container" class="testimonials-container">
+      <!-- Testimonials will be loaded here dynamically -->
+      <p style="text-align: center; color: #666;">Loading testimonials...</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <span class="footer-logo">◎ Onvara Creatives</span>
+      <p class="footer-desc">Designing brands that leave a mark. Logos, UI/UX, packaging, and more—crafted with care and strategy.</p>
+    </div>
+
+    <div class="footer-links col">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links col">
+      <h4>Socials</h4>
+      <ul class="socials">
+        <li><a href="#">Twitter</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <small>© <span id="year"></span> Onvara Creatives. All rights reserved.</small>
+  </div>
+</footer>
+</body>
+</html>

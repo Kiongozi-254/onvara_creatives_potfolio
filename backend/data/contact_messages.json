@@ -1,0 +1,26 @@
+[
+  {
+    "id": "16293480",
+    "name": "Salim",
+    "email": "othyenosalim@gmail.com",
+    "phone": "+254 746 948367",
+    "subject": "Design",
+    "message": "Can you design a logo for my business",
+    "received_at": "2025-12-16T01:25:47.659991",
+    "status": "replied",
+    "ip_address": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+  },
+  {
+    "id": "12609827",
+    "name": "salim",
+    "email": "rmugambi449@gmail.com",
+    "phone": "0702943175",
+    "subject": "Math",
+    "message": "Hello, bwana salim",
+    "received_at": "2025-12-20T20:20:31.349451",
+    "status": "unread",
+    "ip_address": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+  }
+]

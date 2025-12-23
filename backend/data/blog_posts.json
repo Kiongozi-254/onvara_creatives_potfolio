@@ -1,0 +1,59 @@
+[
+  {
+    "id": "c971e975",
+    "title": "My First Blog Post",
+    "slug": "design-trends-2024",
+    "author": "Salim Mbita",
+    "content": "<h2>Embracing the Future of Design</h2><p>The design landscape is constantly evolving, and 2024 brings exciting new trends that blend technology with creativity...</p><p>From immersive 3D elements to sustainable design practices, this year is all about creating meaningful connections with your audience.</p>",
+    "excerpt": "Discover the top design trends shaping 2024 and learn how to incorporate them into your projects.",
+    "featured_image": "",
+    "publish_date": "2025-12-15",
+    "updated_at": "2025-12-15",
+    "status": "published",
+    "tags": [
+      "design",
+      "trends",
+      "2024",
+      "innovation"
+    ],
+    "meta_description": "Explore the top 5 design trends for 2024 that every graphic designer should know about."
+  },
+  {
+    "id": "bcecd669",
+    "title": "The Psychology of Color in Branding",
+    "slug": "psychology-color-branding",
+    "author": "Onvara Designer",
+    "content": "<h2>How Colors Influence Perception</h2><p>Colors are more than just visual elements; they evoke emotions and influence decisions...</p><p>Understanding color psychology can help you create brands that resonate deeply with your target audience.</p>",
+    "excerpt": "Learn how different colors affect consumer behavior and brand perception in our comprehensive guide.",
+    "featured_image": "",
+    "publish_date": "2025-11-29",
+    "updated_at": "2025-11-29",
+    "status": "published",
+    "tags": [
+      "branding",
+      "color",
+      "psychology",
+      "marketing"
+    ],
+    "meta_description": "Discover how color psychology impacts branding and consumer behavior in this detailed analysis."
+  },
+  {
+    "id": "64562a89",
+    "title": "Example",
+    "slug": "example",
+    "author": "Royford",
+    "content": "<p>Write something here about the blog post...</p>",
+    "excerpt": "Short summary here",
+    "featured_image": "",
+    "publish_date": "2025-12-15",
+    "updated_at": "2025-12-15",
+    "status": "published",
+    "tags": [
+      "design",
+      "trends",
+      "2024",
+      "innovation"
+    ],
+    "meta_description": "The description goes here"
+  }
+]
