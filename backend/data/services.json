@@ -1,0 +1,84 @@
+[
+  {
+    "id": "86b27e0a",
+    "title": "Banner Creation",
+    "description": "Custom logo creation that captures your brand identity and communicates your values effectively. I create memorable logos that stand out in today's competitive market.",
+    "price_range": "$500 - $1,500",
+    "features": [
+      "3 Unique Concepts\\nUnlimited Revisions\\nSource Files (AI, EPS, PDF, PNG)\\nColor Variations\\nBrand Guidelines Overview"
+    ],
+    "order": 1,
+    "icon": ""
+  },
+  {
+    "id": "291d1e0a",
+    "title": "Brand Identity",
+    "description": "Complete brand guidelines and visual identity system that ensures consistency across all touchpoints. Establish a cohesive brand that tells your story.",
+    "icon": "",
+    "price_range": "$1,500 - $3,000",
+    "features": [
+      "Complete Style Guide",
+      "Color Palette",
+      "Typography System",
+      "Logo Variations",
+      "Brand Assets",
+      "Usage Guidelines"
+    ],
+    "order": 2
+  },
+  {
+    "id": "9b84f811",
+    "title": "Print Design",
+    "description": "Professional print materials that make a lasting impression. From business cards to brochures, I design print materials that get noticed.",
+    "price_range": "$300 - $2,000",
+    "features": [
+      "Business Cards\\nBrochures & Flyers\\nLetterheads\\nPackaging Design\\nPrint-Ready Files\\nVendor Coordination"
+    ],
+    "order": 3,
+    "icon": ""
+  },
+  {
+    "id": "93227251",
+    "title": "Logo Design",
+    "description": "Shows uniqueness of your businness.",
+    "price_range": "$300 - $2,000",
+    "features": [
+      "creativity"
+    ],
+    "order": 1,
+    "icon": ""
+  },
+  {
+    "id": "52797251",
+    "title": "Business Cards",
+    "description": "Bla bla bla . The actual bffn,ms.dlvv,. ngfjd ;\r\n/. nklhhnm  ,nmkyugfh  kljlydguhb",
+    "price_range": "$300 - $2,000",
+    "features": [
+      "hfjk,gm  hium.,/ bhja,"
+    ],
+    "order": 2,
+    "icon": ""
+  },
+  {
+    "id": "e1a13f00",
+    "title": "Onvara  creatives logo redesign",
+    "description": "This  was  quite  a tiresome  projects  that required  maximum concentration, we  made  it  to copletion",
+    "price_range": "Ksh 10,000",
+    "features": [
+      "Can  fit to all type  of  surfaces"
+    ],
+    "order": 1,
+    "icon": ""
+  },
+  {
+    "id": "5ca5e43b",
+    "title": "Screen Printing",
+    "description": "Lorem ipsum",
+    "price_range": "1500-1000",
+    "features": [
+      "gffdcfgxsrstdg"
+    ],
+    "order": 1,
+    "icon": ""
+  }
+]
